@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jordan 4 Retro - Metallic Gold</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #d8b4f8; /* Lila claro */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      width: 350px;
+      padding: 20px;
+      text-align: center;
+    }
+
+   .shoe img {
+  width: 100%;
+  border-radius: 15px;
+  animation: floatShoe 2.5s ease-in-out infinite;
+}
+
+@keyframes floatShoe {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+    .info h1 {
+      font-size: 24px;
+      margin: 15px 0 10px;
+      color: #6b21a8; /* Tono púrpura más fuerte */
+    }
+
+    .info p {
+      font-size: 16px;
+      color: #444;
+    }
+
+    button {
+      background-color: #a855f7;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #9333ea;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="shoe">
+      <img src="715508-800-auto.jpg" alt="Jordan 4 Retro Metallic Gold">
+    </div>
+    <div class="info">
+      <h1>Jordan 4 Retro</h1>
+      <p>Edición "Metallic Gold" con detalles en dorado y cuero blanco premium. Elegancia y estilo en cada paso.</p>
+      <button>
+        <span class="cart-icon">🛒</span>
+        Comprar ahora
+      </button>
+    </div>
+  </div>
+</body>
+</html>
